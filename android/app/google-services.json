@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "945641152692",
+    "project_id": "discipline---habit-tracker",
+    "storage_bucket": "discipline---habit-tracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945641152692:android:319e9b9ee901ecedbe77e1",
+        "android_client_info": {
+          "package_name": "com.example.growthapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "945641152692-en2qcfjmv830hgc3qhvl973k2en9on1o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKo_5VRx1RMl-PMD0uFayaenYS7gjapQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "945641152692-en2qcfjmv830hgc3qhvl973k2en9on1o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "945641152692-ftg3pk3fieflth8pdl6irgeglos8nctb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.growthapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
